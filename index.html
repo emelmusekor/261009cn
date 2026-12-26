@@ -6,8 +6,12 @@
   <meta name="theme-color" content="#173fd7">
   <meta name="description" content="초등방과후학교 강사를 위한 AI 직무역량 10차시 연수 원고. Google 업무 도구, Gemini, 수업자료, 이미지·영상, 업무관리와 통합 프로젝트를 읽고 실습합니다.">
   <title>AI 직무역량 연수 · 10차시 원고와 실습</title>
+<meta property="og:title" content="AI 직무역량 연수 · 10차시 원고와 실습">
+<meta property="og:description" content="10차시 원고와 실습을 묶은 연수 자료입니다.">
+<meta property="og:image" content="https://emelmusekor.github.io/shots/261009cn.webp">
+<meta property="og:url" content="https://emelmusekor.github.io/261009cn/">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23173fd7'/%3E%3Cpath d='M8 8h7v17H8zm10 0h6v17h-6z' fill='white'/%3E%3Cpath d='M10 12h3m7 0h2M10 16h3m7 0h2' stroke='%23173fd7' stroke-width='1.5'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
   <script defer src="app.js"></script>
 </head>
 <body>
@@ -15,7 +19,7 @@
   <header class="topbar">
     <a href="#manuscript" class="brand"><span class="brand-mark" aria-hidden="true"><span></span><span></span></span><span>AI 직무역량<span class="brand-sub">연수 원고</span></span></a>
     <nav class="top-links" aria-label="주요 메뉴"><a href="#manuscript">원고</a><a href="#practice">실습</a><a href="#readings">읽을거리</a><a href="#tools">도구</a></nav>
-    <div class="top-actions"><button type="button" id="open-search" class="search-trigger"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><span>원고 검색</span><kbd>/</kbd></button><button type="button" id="open-menu" class="menu-trigger" aria-label="차시 목차 열기"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button></div>
+    <div class="top-actions"><button type="button" id="open-search" class="search-trigger" aria-label="원고 검색"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg><span>원고 검색</span><kbd>/</kbd></button><button type="button" id="open-menu" class="menu-trigger" aria-label="차시 목차 열기"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></svg></button></div>
   </header>
   <aside class="sidebar" aria-label="차시 목차"><div class="sidebar-title"><span>연수 목차</span><span>10차시</span></div><nav><a class="overview-link" href="#manuscript">연수 시작</a><p class="nav-group">1일차 <span>업무 기반과 AI 시작</span></p><ol class="lesson-nav"><li><a href="#lesson-01" data-nav-lesson="1"><span>01</span><span>업무환경과 계정</span></a></li><li><a href="#lesson-02" data-nav-lesson="2"><span>02</span><span>Gmail과 Drive</span></a></li><li><a href="#lesson-03" data-nav-lesson="3"><span>03</span><span>팀 자료와 동기화</span></a></li><li><a href="#lesson-04" data-nav-lesson="4"><span>04</span><span>Gemini 시작하기</span></a></li><li><a href="#lesson-05" data-nav-lesson="5"><span>05</span><span>요청문과 업무 문서</span></a></li></ol><p class="nav-group">2일차 <span>수업자료와 통합 프로젝트</span></p><ol class="lesson-nav"><li><a href="#lesson-06" data-nav-lesson="6"><span>06</span><span>수업안·학습지·평가</span></a></li><li><a href="#lesson-07" data-nav-lesson="7"><span>07</span><span>이미지와 포스터</span></a></li><li><a href="#lesson-08" data-nav-lesson="8"><span>08</span><span>30초 안내 영상</span></a></li><li><a href="#lesson-09" data-nav-lesson="9"><span>09</span><span>업무관리와 출결부</span></a></li><li><a href="#lesson-10" data-nav-lesson="10"><span>10</span><span>꾸러미 완성과 발표</span></a></li></ol><div class="sidebar-links"><a href="#practice">실습 도구</a><a href="#readings">읽을거리와 최신 동향</a><a href="#tools">도구 바로가기</a></div></nav><div class="sidebar-footer">2026.10.09–10.10<br>호서대학교 앵커 늘봄학교<br>충남 1권역</div></aside>
   <div class="page-grid">
@@ -232,7 +236,7 @@
           <div class="fact-actions"><button type="button" id="download-facts" class="button secondary-button">카드 내려받기</button><button type="button" id="reset-facts" class="small-button">입력 지우기</button></div><p class="local-note">입력 내용은 이 브라우저 화면에서만 사용합니다. 새로고침 전에 카드를 내려받아 보관합니다.</p>
         </div>
         <div class="prompt-panel"><label class="select-label" for="prompt-type">만들 자료</label><select id="prompt-type"><option value="intro">04차시 · 자기소개문</option><option value="mail">05차시 · 협조 요청 메일</option><option value="notice">05차시 · 가정통신문 문안</option><option value="lesson">06차시 · 수업안</option><option value="worksheet">06차시 · 학습지</option><option value="rubric">06차시 · 루브릭</option><option value="poster">07차시 · 포스터 배경</option><option value="storyboard">08차시 · 30초 스토리보드</option><option value="database">09차시 · 업무 DB 설계</option><option value="package">10차시 · 꾸러미 안내</option></select>
-          <div class="prompt workspace-prompt"><div class="prompt-head"><span>내 기준정보로 만든 요청문</span><button class="copy-button" type="button" data-copy="generated-prompt">복사</button></div><pre id="generated-prompt"></pre></div>
+          <div class="prompt workspace-prompt"><div class="prompt-head"><span>내 기준정보로 만든 요청문</span><button class="copy-button" type="button" data-copy="generated-prompt">복사</button></div><pre id="generated-prompt" tabindex="0"></pre></div>
           <div class="prompt-actions"><a class="button primary" href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Gemini 열기</a><button class="button secondary-button" type="button" id="download-prompt">요청문 내려받기</button></div><p class="secondary">요청문을 복사해 Gemini 입력창에 붙여 넣습니다. AI 답변의 사실·수량·학년 수준은 원자료와 대조합니다.</p>
         </div>
       </div>
