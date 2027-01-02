@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
+<script>/* 파일 하나를 못 받으면 한 번만 스스로 다시 연다 */addEventListener('error',function(e){var t=e.target,k='re:'+location.pathname;if(!t||!(t.tagName==='SCRIPT'||(t.rel==='stylesheet'&&t.href.indexOf(location.origin)===0))||performance.now()>2e4)return;try{if(Date.now()-(+sessionStorage.getItem(k)||0)<6e5)return;sessionStorage.setItem(k,Date.now());setTimeout(function(){location.reload()},900)}catch(_){}},true)</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173fd7">
   <meta name="description" content="초등방과후학교 강사를 위한 AI 직무역량 10차시 연수 원고. Google 업무 도구, Gemini, 수업자료, 이미지·영상, 업무관리와 통합 프로젝트를 읽고 실습합니다.">
